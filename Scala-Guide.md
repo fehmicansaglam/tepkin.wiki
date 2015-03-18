@@ -1,3 +1,8 @@
+### <a name='linelength'>Line Length</a>
+
+- Limit lines to 120 characters.
+- The only exceptions are import statements and URLs (although even for those, try to keep them under 120 chars).
+
 ### <a name='indent'>Spacing and Indentation</a>
 
 - Use 2-space indentation in general.
