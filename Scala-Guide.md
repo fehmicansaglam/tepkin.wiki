@@ -25,6 +25,15 @@
   val multiply = "*"
   ```
 
+### <a name='type_inference'>Type Inference</a>
+
+Scala type inference, especially left-side type inference and closure inference, can make code more concise. That said, there are a few cases where explicit typing should be used:
+
+- __Public methods should be explicitly typed__, otherwise the compiler's inferred type can often surprise you.
+- __Implicit methods should be explicitly typed__, otherwise it can crash the Scala compiler with incremental compilation.
+- __Variables or closures with non-obvious types should be explicitly typed__. A good litmus test is that explicit types should be used if a code reviewer cannot determine the type in 3 seconds.
+
+
 ### <a name='implicits'>Implicits</a>
 
 __Do NOT use implicits__, unless:
